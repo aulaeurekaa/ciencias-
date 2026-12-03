@@ -1,0 +1,2111 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aula Eureka | Entiende, no memorices — Clases de Matemáticas y Física</title>
+  <meta name="description" content="Servicios educativos especializados en Matemáticas y Física en Cuenca, Ecuador y modalidad virtual. Clases personalizadas, ejercicios resueltos paso a paso en video y clase de prueba gratuita.">
+  <meta name="keywords" content="Aula Eureka, clases de matemáticas Cuenca, clases de física Cuenca, refuerzo escolar, apoyo universitario, Kevin Villa, ejercicios resueltos en video">
+  <meta name="author" content="Kevin Villa - Aula Eureka">
+  
+  <!-- Open Graph / Redes Sociales -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aula Eureka | Entiende, no memorices">
+  <meta property="og:description" content="Clases personalizadas de Matemáticas y Física en Cuenca y modalidad virtual. Agenda tu clase de prueba gratuita de 30 minutos.">
+  <meta property="og:locale" content="es_EC">
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #0a1628;
+      --navy-light: #132644;
+      --sky: #9cc9ff;
+      --blue-strong: #1d63dc;
+      --blue-strong-hover: #154eb3;
+      --whatsapp: #1fa855;
+      --whatsapp-hover: #178a44;
+      --bg-white: #ffffff;
+      --bg-light: #f4f7fb;
+      --text-dark: #1a2433;
+      --text-muted: #475569;
+      --border-light: #dce5f2;
+      --shadow-sm: 0 2px 8px rgba(10, 22, 40, 0.06);
+      --shadow-md: 0 8px 24px rgba(10, 22, 40, 0.09);
+      --shadow-lg: 0 16px 36px rgba(10, 22, 40, 0.14);
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --transition: all 0.28s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text-dark);
+      background-color: var(--bg-white);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.22;
+      letter-spacing: -0.02em;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Fondo de cuadrícula técnica sutil */
+    .tech-grid-light {
+      background-color: var(--bg-light);
+      background-image: 
+        linear-gradient(to right, rgba(29, 99, 220, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(29, 99, 220, 0.05) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+
+    .tech-grid-dark {
+      background-color: var(--navy);
+      background-image: 
+        linear-gradient(to right, rgba(156, 201, 255, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(156, 201, 255, 0.06) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+
+    /* Botones */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 26px;
+      border-radius: 10px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.98rem;
+      cursor: pointer;
+      border: none;
+      transition: var(--transition);
+      text-align: center;
+    }
+
+    .btn-primary {
+      background-color: var(--blue-strong);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(29, 99, 220, 0.32);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--blue-strong-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(29, 99, 220, 0.42);
+    }
+
+    .btn-whatsapp {
+      background-color: var(--whatsapp);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(31, 168, 85, 0.3);
+    }
+
+    .btn-whatsapp:hover {
+      background-color: var(--whatsapp-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(31, 168, 85, 0.4);
+    }
+
+    .btn-outline-light {
+      background-color: transparent;
+      color: #ffffff;
+      border: 2px solid var(--sky);
+    }
+
+    .btn-outline-light:hover {
+      background-color: rgba(156, 201, 255, 0.14);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-dark {
+      background-color: #ffffff;
+      color: var(--navy);
+      border: 2px solid var(--navy);
+    }
+
+    .btn-outline-dark:hover {
+      background-color: var(--navy);
+      color: #ffffff;
+      transform: translateY(-2px);
+    }
+
+    /* Etiquetas de sección */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 50px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 14px;
+    }
+
+    .badge-light {
+      background-color: rgba(29, 99, 220, 0.1);
+      color: var(--blue-strong);
+    }
+
+    .badge-dark {
+      background-color: rgba(156, 201, 255, 0.16);
+      color: var(--sky);
+      border: 1px solid rgba(156, 201, 255, 0.3);
+    }
+
+    .section-padding {
+      padding: 88px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 740px;
+      margin: 0 auto 54px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+      color: var(--navy);
+      margin-bottom: 16px;
+    }
+
+    .section-header p {
+      font-size: 1.08rem;
+      color: var(--text-muted);
+    }
+
+    /* 1. Barra de navegación */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: rgba(10, 22, 40, 0.97);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(156, 201, 255, 0.15);
+      padding: 14px 0;
+    }
+
+    .nav-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #ffffff;
+    }
+
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      background: linear-gradient(135deg, var(--blue-strong), #3b82f6);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      font-size: 1.2rem;
+      border: 1px solid var(--sky);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.22rem;
+      color: #ffffff;
+      line-height: 1.1;
+    }
+
+    .brand-tagline {
+      font-size: 0.75rem;
+      color: var(--sky);
+      font-weight: 500;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+    }
+
+    .nav-links a {
+      color: #e2e8f0;
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--sky);
+    }
+
+    .nav-cta {
+      padding: 10px 18px;
+      font-size: 0.88rem;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: 1px solid rgba(156, 201, 255, 0.35);
+      color: #ffffff;
+      padding: 8px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1.2rem;
+    }
+
+    /* 2. Portada principal (Hero) */
+    .hero {
+      position: relative;
+      color: #ffffff;
+      padding: 88px 0 96px;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-slogan-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: rgba(156, 201, 255, 0.14);
+      border: 1px solid rgba(156, 201, 255, 0.35);
+      color: var(--sky);
+      padding: 7px 16px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 4.3vw, 3.35rem);
+      color: #ffffff;
+      margin-bottom: 20px;
+      font-weight: 800;
+    }
+
+    .hero h1 span {
+      color: var(--sky);
+    }
+
+    .hero-subtitle {
+      font-size: 1.16rem;
+      color: #e2e8f0;
+      margin-bottom: 28px;
+      max-width: 600px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-bottom: 34px;
+      font-size: 0.92rem;
+      color: #cbd5e1;
+    }
+
+    .hero-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    /* Panel científico decorativo en Hero */
+    .hero-visual {
+      background-color: var(--navy-light);
+      border: 1px solid rgba(156, 201, 255, 0.25);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+    }
+
+    .formula-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(156, 201, 255, 0.18);
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.84rem;
+      color: var(--sky);
+    }
+
+    .wave-canvas-box {
+      background-color: rgba(10, 22, 40, 0.7);
+      border-radius: 12px;
+      padding: 16px;
+      border: 1px solid rgba(156, 201, 255, 0.15);
+      margin-bottom: 20px;
+    }
+
+    .hero-trial-card {
+      background-color: #ffffff;
+      color: var(--navy);
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .hero-trial-card h3 {
+      font-size: 1.08rem;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .hero-trial-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    /* 3. Propuesta educativa (Padres y Estudiantes) */
+    .value-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 32px;
+    }
+
+    .value-card {
+      background-color: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+    }
+
+    .value-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--sky);
+    }
+
+    .value-card-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .value-icon {
+      width: 50px;
+      height: 50px;
+      border-radius: 12px;
+      background-color: rgba(29, 99, 220, 0.1);
+      color: var(--blue-strong);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      flex-shrink: 0;
+    }
+
+    .value-card h3 {
+      font-size: 1.38rem;
+      color: var(--navy);
+    }
+
+    .value-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .value-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      color: var(--text-dark);
+      font-size: 0.98rem;
+    }
+
+    .check-circle {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background-color: rgba(29, 99, 220, 0.12);
+      color: var(--blue-strong);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.78rem;
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    /* 4. Servicios educativos */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px;
+    }
+
+    .service-card {
+      background-color: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: var(--transition);
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--blue-strong);
+    }
+
+    .service-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--blue-strong);
+      background-color: rgba(29, 99, 220, 0.08);
+      padding: 4px 10px;
+      border-radius: 6px;
+      display: inline-block;
+      margin-bottom: 14px;
+    }
+
+    .service-card h3 {
+      font-size: 1.22rem;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .service-card p {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .service-bullets {
+      border-top: 1px solid var(--border-light);
+      padding-top: 14px;
+      margin-top: auto;
+      display: grid;
+      gap: 7px;
+      font-size: 0.88rem;
+      color: var(--text-dark);
+    }
+
+    .service-bullets li::before {
+      content: "• ";
+      color: var(--blue-strong);
+      font-weight: 700;
+    }
+
+    /* 5. Sección destacada: Ejercicios resueltos paso a paso */
+    .video-feature {
+      color: #ffffff;
+    }
+
+    .video-feature-box {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 44px;
+      align-items: center;
+      background-color: var(--navy-light);
+      border: 1px solid rgba(156, 201, 255, 0.25);
+      border-radius: var(--radius-lg);
+      padding: 44px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .video-feature h2 {
+      font-size: clamp(1.8rem, 3vw, 2.35rem);
+      color: #ffffff;
+      margin-bottom: 16px;
+    }
+
+    .video-feature p {
+      color: #e2e8f0;
+      font-size: 1.04rem;
+      margin-bottom: 20px;
+    }
+
+    .video-note {
+      background-color: rgba(156, 201, 255, 0.1);
+      border-left: 4px solid var(--sky);
+      padding: 14px 18px;
+      border-radius: 0 8px 8px 0;
+      color: #f1f5f9;
+      font-size: 0.94rem;
+      margin-bottom: 26px;
+    }
+
+    .steps-panel {
+      background-color: #ffffff;
+      color: var(--text-dark);
+      border-radius: var(--radius-md);
+      padding: 30px;
+    }
+
+    .steps-panel h3 {
+      color: var(--navy);
+      font-size: 1.22rem;
+      margin-bottom: 20px;
+    }
+
+    .step-item {
+      display: flex;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .step-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .step-num {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background-color: var(--navy);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .step-text strong {
+      display: block;
+      color: var(--navy);
+      font-size: 0.98rem;
+      margin-bottom: 2px;
+    }
+
+    .step-text span {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* 6. Cómo funciona el servicio + Horarios */
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+      margin-bottom: 48px;
+    }
+
+    .process-card {
+      background-color: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 26px 22px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .process-number {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background-color: var(--blue-strong);
+      color: #ffffff;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+    }
+
+    .process-card h3 {
+      font-size: 1.08rem;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .process-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .schedule-banner {
+      background-color: #ffffff;
+      border: 1px solid var(--border-light);
+      border-left: 5px solid var(--blue-strong);
+      border-radius: var(--radius-md);
+      padding: 28px 32px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .schedule-item h4 {
+      color: var(--navy);
+      font-size: 1.02rem;
+      margin-bottom: 6px;
+    }
+
+    .schedule-item p {
+      color: var(--text-dark);
+      font-size: 0.95rem;
+    }
+
+    /* 7. Precios y paquetes */
+    .pricing-layout {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 32px;
+      align-items: start;
+      margin-bottom: 32px;
+    }
+
+    .table-card {
+      background-color: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .table-card-header {
+      background-color: var(--navy);
+      color: #ffffff;
+      padding: 20px 26px;
+    }
+
+    .table-card-header h3 {
+      font-size: 1.2rem;
+      color: #ffffff;
+    }
+
+    .table-card-header p {
+      font-size: 0.88rem;
+      color: var(--sky);
+      margin-top: 4px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      padding: 16px 24px;
+      text-align: left;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    th {
+      background-color: var(--bg-light);
+      color: var(--navy);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    td {
+      color: var(--text-dark);
+      font-size: 0.98rem;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .price-highlight {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      color: var(--blue-strong);
+      font-size: 1.12rem;
+    }
+
+    .pricing-notes {
+      background-color: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 24px 28px;
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .pricing-notes h4 {
+      color: var(--navy);
+      margin-bottom: 10px;
+      font-size: 1.05rem;
+    }
+
+    .pricing-notes ul {
+      display: grid;
+      gap: 6px;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .pricing-notes li::before {
+      content: "• ";
+      color: var(--blue-strong);
+      font-weight: 700;
+    }
+
+    .trial-highlight-box {
+      background-color: var(--bg-light);
+      border: 1px solid var(--sky);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      text-align: center;
+    }
+
+    .trial-highlight-box strong {
+      display: block;
+      color: var(--navy);
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+    }
+
+    .trial-highlight-box p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    /* 8. Programa de apoyo educativo */
+    .support-section {
+      background-color: #ffffff;
+    }
+
+    .support-wrapper {
+      background: linear-gradient(135deg, #f4f8ff 0%, #ebf3ff 100%);
+      border: 1px solid #c7ddff;
+      border-radius: var(--radius-lg);
+      padding: 46px;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .support-quote {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--blue-strong);
+      margin-bottom: 16px;
+    }
+
+    .support-wrapper h2 {
+      color: var(--navy);
+      font-size: clamp(1.8rem, 3vw, 2.3rem);
+      margin-bottom: 14px;
+    }
+
+    .support-wrapper p {
+      color: var(--text-dark);
+      margin-bottom: 18px;
+      font-size: 1rem;
+    }
+
+    .support-rules {
+      background-color: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin-bottom: 24px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .support-rules li {
+      margin-bottom: 6px;
+    }
+
+    .support-rules li:last-child {
+      margin-bottom: 0;
+    }
+
+    .support-steps-card {
+      background-color: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 30px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .support-steps-card h3 {
+      color: var(--navy);
+      margin-bottom: 18px;
+      font-size: 1.18rem;
+    }
+
+    /* 9. Presentación del docente (Fondo claro, nombre en azul marino, descripción en gris oscuro) */
+    .teacher-section {
+      background-color: var(--bg-light);
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .teacher-card {
+      background-color: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 46px;
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      gap: 44px;
+      align-items: center;
+      box-shadow: var(--shadow-md);
+    }
+
+    .teacher-photo-placeholder {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      background-color: #f1f5f9;
+      border: 2px dashed #94a3b8;
+      border-radius: var(--radius-md);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+      color: #334155;
+    }
+
+    .teacher-photo-placeholder svg {
+      width: 56px;
+      height: 56px;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .teacher-photo-placeholder strong {
+      display: block;
+      color: var(--navy);
+      font-size: 0.96rem;
+      margin-bottom: 6px;
+    }
+
+    .teacher-photo-placeholder span {
+      font-size: 0.84rem;
+      color: #475569;
+    }
+
+    .teacher-info h2 {
+      color: #0a1628; /* Azul marino explícito */
+      font-size: clamp(1.9rem, 3.2vw, 2.5rem);
+      margin-bottom: 18px;
+    }
+
+    .teacher-credentials {
+      display: grid;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .teacher-credentials li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      color: #1f2937; /* Gris oscuro de alto contraste */
+      font-size: 1rem;
+      font-weight: 500;
+    }
+
+    .teacher-quote {
+      background-color: #f8fafc;
+      border-left: 4px solid var(--navy);
+      padding: 20px 24px;
+      border-radius: 0 10px 10px 0;
+      color: #1f2937; /* Gris oscuro legible */
+      font-size: 1.03rem;
+      font-style: italic;
+      line-height: 1.7;
+    }
+
+    /* 10. Preguntas frecuentes (FAQ) */
+    .faq-list {
+      max-width: 840px;
+      margin: 0 auto;
+      display: grid;
+      gap: 14px;
+    }
+
+    .faq-item {
+      background-color: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 20px 24px;
+      text-align: left;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--navy);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      cursor: pointer;
+    }
+
+    .faq-question:hover {
+      background-color: #f8fafc;
+    }
+
+    .faq-icon {
+      font-size: 1.3rem;
+      color: var(--blue-strong);
+      transition: transform 0.25s ease;
+      flex-shrink: 0;
+    }
+
+    .faq-item.active .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+      padding: 0 24px;
+      color: var(--text-dark);
+      font-size: 0.97rem;
+    }
+
+    .faq-item.active .faq-answer {
+      max-height: 260px;
+      padding-bottom: 20px;
+    }
+
+    /* 11. Contacto y redes sociales */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+
+    .contact-card {
+      background-color: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .contact-card h3 {
+      color: var(--navy);
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+    }
+
+    .contact-card p {
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+
+    .quick-wa-grid {
+      display: grid;
+      gap: 12px;
+    }
+
+    .contact-methods {
+      display: grid;
+      gap: 18px;
+    }
+
+    .contact-method-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 16px;
+      background-color: var(--bg-light);
+      border-radius: 10px;
+      border: 1px solid var(--border-light);
+    }
+
+    .contact-method-item strong {
+      display: block;
+      color: var(--navy);
+      font-size: 0.96rem;
+    }
+
+    .contact-method-item a, .contact-method-item span {
+      color: var(--blue-strong);
+      font-weight: 600;
+      font-size: 0.95rem;
+      word-break: break-word;
+    }
+
+    .contact-method-item span.plain-text {
+      color: var(--text-dark);
+      font-weight: 400;
+    }
+
+    /* 12. Pie de página */
+    footer {
+      background-color: var(--navy);
+      color: #e2e8f0;
+      padding: 56px 0 32px;
+      border-top: 1px solid rgba(156, 201, 255, 0.15);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 36px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid rgba(156, 201, 255, 0.15);
+      margin-bottom: 24px;
+    }
+
+    .footer-brand p {
+      color: #cbd5e1;
+      font-size: 0.94rem;
+      margin-top: 14px;
+      max-width: 360px;
+    }
+
+    footer h4 {
+      color: #ffffff;
+      font-size: 1.02rem;
+      margin-bottom: 14px;
+    }
+
+    .footer-links {
+      display: grid;
+      gap: 8px;
+      font-size: 0.92rem;
+    }
+
+    .footer-links a {
+      color: #cbd5e1;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover {
+      color: var(--sky);
+    }
+
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      font-size: 0.88rem;
+      color: #94a3b8;
+    }
+
+    /* Botón flotante de WhatsApp */
+    .floating-wa {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 990;
+      background-color: var(--whatsapp);
+      color: #ffffff;
+      padding: 14px 20px;
+      border-radius: 50px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.92rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 8px 24px rgba(10, 22, 40, 0.28);
+      transition: var(--transition);
+    }
+
+    .floating-wa:hover {
+      background-color: var(--whatsapp-hover);
+      transform: translateY(-3px);
+    }
+
+    /* Animaciones sutiles de aparición */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .hero-grid,
+      .video-feature-box,
+      .pricing-layout,
+      .support-wrapper,
+      .teacher-card,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .schedule-banner {
+        grid-template-columns: 1fr;
+      }
+
+      .teacher-photo-placeholder {
+        max-width: 280px;
+        margin: 0 auto;
+      }
+
+      .pricing-notes {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: var(--navy);
+        flex-direction: column;
+        padding: 20px 24px;
+        border-bottom: 1px solid rgba(156, 201, 255, 0.2);
+        align-items: flex-start;
+        gap: 16px;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .mobile-menu-btn {
+        display: block;
+      }
+
+      .value-grid,
+      .services-grid,
+      .process-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section-padding {
+        padding: 64px 0;
+      }
+
+      .video-feature-box,
+      .support-wrapper,
+      .teacher-card {
+        padding: 28px 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. BARRA DE NAVEGACIÓN -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#inicio" class="brand-logo" aria-label="Aula Eureka Inicio">
+        <div class="brand-icon" aria-hidden="true">∑∫</div>
+        <div class="brand-text">
+          <span class="brand-name">Aula Eureka</span>
+          <span class="brand-tagline">Entiende, no memorices</span>
+        </div>
+      </a>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú de navegación" aria-expanded="false">
+        ☰
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="#propuesta">Propuesta</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#ejercicios-video">Ejercicios en video</a>
+        <a href="#precios">Precios</a>
+        <a href="#apoyo-educativo">Apoyo educativo</a>
+        <a href="#docente">Docente</a>
+        <a href="#preguntas">FAQ</a>
+        <a href="https://wa.me/593984019121?text=Hola%20Aula%20Eureka,%20quisiera%20agendar%20mi%20clase%20de%20prueba%20gratuita%20de%2030%20minutos." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp nav-cta">
+          Clase de prueba
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. PORTADA PRINCIPAL -->
+    <section id="inicio" class="hero tech-grid-dark">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-slogan-pill">
+            <span>Aula Eureka</span> • <span>«Entiende, no memorices»</span>
+          </div>
+          <h1>Comprende <span>Matemáticas y Física</span> de una manera diferente</h1>
+          <p class="hero-subtitle">
+            Clases personalizadas, ejercicios explicados y recursos digitales para aprender con confianza.
+          </p>
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <span>📍 Presencial en Cuenca, Ecuador</span>
+            </div>
+            <div class="hero-meta-item">
+              <span>💻 Virtual para cualquier ciudad</span>
+            </div>
+          </div>
+          <div class="hero-actions">
+            <a href="https://wa.me/593984019121?text=Hola%20Aula%20Eureka,%20quisiera%20agendar%20mi%20clase%20de%20prueba%20gratuita%20de%2030%20minutos." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+              Agenda tu clase de prueba
+            </a>
+            <a href="#servicios" class="btn btn-outline-light">
+              Conoce nuestros servicios
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Representación visual científica de Matemáticas y Física">
+          <div class="formula-bar">
+            <span>f(x) = A · sin(ωt + φ)</span>
+            <span>Δx = v₀t + ½at²</span>
+          </div>
+          <div class="wave-canvas-box">
+            <svg viewBox="0 0 400 130" width="100%" height="130" role="img" aria-label="Gráfico de onda senoidal y ejes cartesianos">
+              <!-- Ejes -->
+              <line x1="20" y1="65" x2="385" y2="65" stroke="#9cc9ff" stroke-opacity="0.45" stroke-width="1.5" />
+              <line x1="45" y1="12" x2="45" y2="118" stroke="#9cc9ff" stroke-opacity="0.45" stroke-width="1.5" />
+              <!-- Líneas guía -->
+              <line x1="20" y1="25" x2="385" y2="25" stroke="#9cc9ff" stroke-opacity="0.15" stroke-dasharray="4 4" />
+              <line x1="20" y1="105" x2="385" y2="105" stroke="#9cc9ff" stroke-opacity="0.15" stroke-dasharray="4 4" />
+              <!-- Onda senoidal -->
+              <path d="M 45 65 Q 87.5 5, 130 65 T 215 65 T 300 65 T 385 65" fill="none" stroke="#9cc9ff" stroke-width="3" />
+              <!-- Segunda curva armónica -->
+              <path d="M 45 65 Q 87.5 110, 130 65 T 215 65 T 300 65 T 385 65" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-dasharray="5 4" />
+              <!-- Nodos -->
+              <circle cx="45" cy="65" r="4" fill="#ffffff" />
+              <circle cx="130" cy="65" r="4" fill="#9cc9ff" />
+              <circle cx="215" cy="65" r="4" fill="#9cc9ff" />
+              <circle cx="300" cy="65" r="4" fill="#9cc9ff" />
+            </svg>
+          </div>
+          <div class="hero-trial-card">
+            <h3>Clase de prueba gratuita (30 minutos)</h3>
+            <p>Conoce nuestra metodología mediante videollamada antes de tomar una decisión, sin compromiso.</p>
+            <a href="https://wa.me/593984019121?text=Hola%20Aula%20Eureka,%20me%20gustar%C3%ADa%20solicitar%20la%20clase%20de%20prueba%20gratuita%20de%2030%20minutos." target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width: 100%;">
+              Solicitar prueba gratuita por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PRESENTACIÓN DE LA PROPUESTA EDUCATIVA -->
+    <section id="propuesta" class="section-padding">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="badge badge-light">Propuesta Educativa</span>
+          <h2>Un puente entre la claridad académica y la tranquilidad familiar</h2>
+          <p>
+            En Aula Eureka combinamos rigor pedagógico, herramientas digitales y cercanía humana para que el aprendizaje de Matemáticas y Física sea comprensible, ordenado y transparente.
+          </p>
+        </div>
+
+        <div class="value-grid">
+          <!-- Propuesta para padres -->
+          <article class="value-card reveal">
+            <div class="value-card-header">
+              <div class="value-icon" aria-hidden="true">🤝</div>
+              <div>
+                <h3>Para padres de familia</h3>
+                <span style="font-size: 0.9rem; color: var(--text-muted);">Tranquilidad, claridad y respaldo</span>
+              </div>
+            </div>
+            <ul class="value-list">
+              <li><span class="check-circle">✓</span><span><strong>Confianza y acompañamiento académico:</strong> Seguimiento constante del proceso formativo de sus hijos.</span></li>
+              <li><span class="check-circle">✓</span><span><strong>Atención personalizada:</strong> Sesiones adaptadas al ritmo y necesidades reales de cada estudiante.</span></li>
+              <li><span class="check-circle">✓</span><span><strong>Seguimiento del aprendizaje:</strong> Retroalimentación clara sobre avances y áreas a fortalecer.</span></li>
+              <li><span class="check-circle">✓</span><span><strong>Comunicación directa:</strong> Contacto ágil y transparente con el docente responsable.</span></li>
+              <li><span class="check-circle">✓</span><span><strong>Precios transparentes:</strong> Tarifas claras desde el inicio, sin costos ocultos.</span></li>
+              <li><span class="check-circle">✓</span><span><strong>Alternativas de apoyo económico:</strong> Programa solidario sujeto a evaluación y disponibilidad para familias que lo necesiten.</span></li>
+            </ul>
+          </article>
+
+          <!-- Propuesta para estudiantes -->
+          <article class="value-card reveal">
+            <div class="value-card-header">
+              <div class="value-icon" aria-hidden="true">📐</div>
+              <div>
+                <h3>Para estudiantes</h3>
+                <span style="font-size: 0.9rem; color: var(--text-muted);">Comprensión real y autonomía</span>
+              </div>
+            </div>
+            <ul class="value-list">
+              <li><span class="check-circle">✓</span><span><strong>Explicaciones sencillas y comprensibles:</strong> Traducimos conceptos abstractos a un lenguaje claro y lógico.</span></li>
+              <li><span class="check-circle">✓</span><span><strong>Resolución de ejercicios paso a paso:</strong> Entiende el porqué de cada fórmula y procedimiento.</span></li>
+              <li><span class="check-circle">✓</span><span><strong>Recursos digitales y simuladores:</strong> Visualiza fenómenos físicos y funciones matemáticas en acción.</span></li>
+              <li><span class="check-circle">✓</span><span><strong>Videos explicativos:</strong> Material claro para repasar a tu propio ritmo cuando lo necesites.</span></li>
+              <li><span class="check-circle">✓</span><span><strong>Preparación para evaluaciones:</strong> Práctica enfocada y estructurada para llegar seguro a tus exámenes.</span></li>
+              <li><span class="check-circle">✓</span><span><strong>Aprendizaje práctico e interactivo:</strong> Participación activa en lugar de memorización mecánica.</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SERVICIOS EDUCATIVOS -->
+    <section id="servicios" class="section-padding tech-grid-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="badge badge-light">Servicios Educativos</span>
+          <h2>Soluciones académicas en Matemáticas y Física</h2>
+          <p>
+            Acompañamiento integral diseñado para fortalecer las bases conceptuales, resolver dudas puntuales y desarrollar autonomía de estudio.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- A. Refuerzo escolar -->
+          <article class="service-card reveal">
+            <div>
+              <span class="service-tag">7.º EGB a 3.º BGU</span>
+              <h3>Refuerzo escolar</h3>
+              <p>
+                Acompañamiento académico personalizado para estudiantes de educación básica superior y bachillerato.
+              </p>
+            </div>
+            <ul class="service-bullets">
+              <li>Matemáticas y Física</li>
+              <li>Preparación para evaluaciones</li>
+              <li>Refuerzo de contenidos</li>
+              <li>Resolución de ejercicios</li>
+              <li>Acompañamiento académico continuo</li>
+            </ul>
+          </article>
+
+          <!-- B. Apoyo universitario -->
+          <article class="service-card reveal">
+            <div>
+              <span class="service-tag">Nivel Superior</span>
+              <h3>Apoyo universitario</h3>
+              <p>
+                Asesorías personalizadas en Matemáticas y Física para estudiantes universitarios que buscan comprender fundamentos y resolver problemas con seguridad.
+              </p>
+            </div>
+            <ul class="service-bullets">
+              <li>Asesoría individualizada</li>
+              <li>Matemáticas y Física universitaria</li>
+              <li>Atención con cita previa</li>
+            </ul>
+          </article>
+
+          <!-- C. Ejercicios resueltos paso a paso (resumen en tarjeta + enlace a sección destacada) -->
+          <article class="service-card reveal">
+            <div>
+              <span class="service-tag">Servicio Destacado</span>
+              <h3>Ejercicios resueltos paso a paso</h3>
+              <p>
+                Envíanos una fotografía o el enunciado de tu ejercicio y recibe un video explicativo detallando fórmulas y razonamiento.
+              </p>
+            </div>
+            <ul class="service-bullets">
+              <li>Explicación en video personalizada</li>
+              <li>Enfoque en comprensión del método</li>
+              <li>Entrega directa por WhatsApp</li>
+            </ul>
+          </article>
+
+          <!-- D. Simuladores y recursos digitales -->
+          <article class="service-card reveal">
+            <div>
+              <span class="service-tag">Tecnología Educativa</span>
+              <h3>Simuladores y recursos digitales</h3>
+              <p>
+                Diseño y utilización de recursos interactivos para visualizar conceptos y facilitar el aprendizaje activo de Matemáticas y Física.
+              </p>
+            </div>
+            <ul class="service-bullets">
+              <li>Visualización dinámica de fenómenos</li>
+              <li>Apoyo interactivo en clase</li>
+            </ul>
+          </article>
+
+          <!-- E. Guías de laboratorio -->
+          <article class="service-card reveal">
+            <div>
+              <span class="service-tag">Ciencias Experimentales</span>
+              <h3>Guías de laboratorio</h3>
+              <p>
+                Elaboración de guías prácticas y actividades experimentales estructuradas para el aprendizaje de conceptos científicos.
+              </p>
+            </div>
+            <ul class="service-bullets">
+              <li>Actividades experimentales claras</li>
+              <li>Conexión entre teoría y práctica</li>
+            </ul>
+          </article>
+
+          <!-- F. Capacitación a padres de familia -->
+          <article class="service-card reveal">
+            <div>
+              <span class="service-tag">Orientación Familiar</span>
+              <h3>Capacitación a padres de familia</h3>
+              <p>
+                Orientación práctica para acompañar el proceso educativo de sus hijos y fortalecer sus hábitos de estudio en casa.
+              </p>
+            </div>
+            <ul class="service-bullets">
+              <li>Estrategias de acompañamiento</li>
+              <li>Fortalecimiento de hábitos de estudio</li>
+            </ul>
+          </article>
+
+          <!-- G. Asesoría metodológica -->
+          <article class="service-card reveal">
+            <div>
+              <span class="service-tag">Apoyo Didáctico</span>
+              <h3>Asesoría metodológica</h3>
+              <p>
+                Apoyo en planificación, diseño de actividades y creación de recursos didácticos relacionados con Matemáticas y Física.
+              </p>
+            </div>
+            <ul class="service-bullets">
+              <li>Planificación y diseño de actividades</li>
+              <li>Recursos didácticos especializados</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SECCIÓN DESTACADA DE EJERCICIOS RESUELTOS CON EXPLICACIÓN EN VIDEO -->
+    <section id="ejercicios-video" class="section-padding video-feature tech-grid-dark">
+      <div class="container">
+        <div class="video-feature-box reveal">
+          <div>
+            <span class="badge badge-dark">Servicio Especializado</span>
+            <h2>Ejercicios resueltos paso a paso</h2>
+            <p>
+              ¿Tienes un ejercicio que no sabes cómo resolver? Envíanos una fotografía o el enunciado. Revisamos el problema, preparamos su resolución y te enviamos un video explicativo donde podrás observar el procedimiento, las fórmulas utilizadas y el razonamiento de cada paso.
+            </p>
+            <div class="video-note">
+              <strong>Enfoque pedagógico:</strong> El objetivo es que comprendas cómo resolver el ejercicio y puedas repetir el procedimiento por tu cuenta. No es una simple entrega de respuestas, sino una guía visual para aprender.
+            </div>
+            <p style="font-size: 0.94rem; color: var(--sky); margin-bottom: 24px;">
+              * El valor y tiempo de entrega se confirman previamente según la complejidad y cantidad de ejercicios.
+            </p>
+            <a href="https://wa.me/593984019121?text=Hola%20Aula%20Eureka,%20quisiera%20solicitar%20la%20resoluci%C3%B3n%20de%20un%20ejercicio%20paso%20a%20paso%20en%20video." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+              Enviar ejercicio por WhatsApp
+            </a>
+          </div>
+
+          <div class="steps-panel">
+            <h3>¿Cómo funciona este servicio?</h3>
+            <div class="step-item">
+              <div class="step-num">1</div>
+              <div class="step-text">
+                <strong>Envía tu ejercicio</strong>
+                <span>El estudiante envía una fotografía legible o el enunciado por WhatsApp.</span>
+              </div>
+            </div>
+            <div class="step-item">
+              <div class="step-num">2</div>
+              <div class="step-text">
+                <strong>Revisión y cotización</strong>
+                <span>Revisamos el ejercicio y confirmamos el precio y tiempo de entrega antes de iniciar.</span>
+              </div>
+            </div>
+            <div class="step-item">
+              <div class="step-num">3</div>
+              <div class="step-text">
+                <strong>Grabación de la resolución</strong>
+                <span>Preparamos la resolución detallada explicando fórmulas y razonamiento paso a paso.</span>
+              </div>
+            </div>
+            <div class="step-item">
+              <div class="step-num">4</div>
+              <div class="step-text">
+                <strong>Entrega por WhatsApp</strong>
+                <span>Enviamos el video explicativo directamente a tu WhatsApp para que lo revises las veces que necesites.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CÓMO FUNCIONA EL SERVICIO Y HORARIOS -->
+    <section id="como-funciona" class="section-padding">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="badge badge-light">Proceso y Horarios</span>
+          <h2>¿Cómo empezar en Aula Eureka?</h2>
+          <p>
+            Un proceso sencillo, ordenado y transparente desde tu primer contacto.
+          </p>
+        </div>
+
+        <div class="process-grid reveal">
+          <div class="process-card">
+            <div class="process-number">1</div>
+            <h3>Escríbenos por WhatsApp</h3>
+            <p>Cuéntanos el nivel educativo, la materia (Matemáticas o Física) y la modalidad que prefieres.</p>
+          </div>
+          <div class="process-card">
+            <div class="process-number">2</div>
+            <h3>Clase de prueba gratuita</h3>
+            <p>Agenda tu sesión de 30 minutos por videollamada para conocer la metodología de enseñanza.</p>
+          </div>
+          <div class="process-card">
+            <div class="process-number">3</div>
+            <h3>Plan y coordinación</h3>
+            <p>Definimos horario, modalidad (virtual o presencial en Cuenca) y confirmamos la tarifa vigente.</p>
+          </div>
+          <div class="process-card">
+            <div class="process-number">4</div>
+            <h3>Sesiones y seguimiento</h3>
+            <p>Iniciamos las clases con recursos digitales, ejercicios guiados y acompañamiento continuo.</p>
+          </div>
+        </div>
+
+        <div class="schedule-banner reveal" aria-label="Horarios de atención">
+          <div class="schedule-item">
+            <h4>🏫 Clases presenciales (Cuenca)</h4>
+            <p>Lunes a sábado de <strong>08:00 a 17:00</strong>.</p>
+          </div>
+          <div class="schedule-item">
+            <h4>💻 Clases virtuales (Cualquier ciudad)</h4>
+            <p>De <strong>08:00 a 21:00</strong>.</p>
+          </div>
+          <div class="schedule-item">
+            <h4>⏱️ Casos extraordinarios y urgentes</h4>
+            <p>Posibilidad de atención hasta las <strong>23:00</strong>, previa coordinación.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. PRECIOS Y PAQUETES -->
+    <section id="precios" class="section-padding tech-grid-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="badge badge-light">Tarifas Transparentes</span>
+          <h2>Precios y paquetes educativos</h2>
+          <p>
+            Tarifas claras de apertura para sesiones individuales y paquetes de acompañamiento continuo.
+          </p>
+        </div>
+
+        <div class="pricing-layout reveal">
+          <!-- Tabla Tarifas por hora -->
+          <div class="table-card">
+            <div class="table-card-header">
+              <h3>Tarifas de apertura por hora</h3>
+              <p>Clases individuales personalizadas</p>
+            </div>
+            <table>
+              <thead>
+                <tr>
+                  <th>Nivel educativo</th>
+                  <th>Modalidad virtual</th>
+                  <th>Modalidad presencial</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Colegio</strong><br><span style="font-size: 0.86rem; color: var(--text-muted);">7.º EGB a 3.º BGU</span></td>
+                  <td class="price-highlight">$6 / hora</td>
+                  <td class="price-highlight">$8 / hora</td>
+                </tr>
+                <tr>
+                  <td><strong>Universidad</strong><br><span style="font-size: 0.86rem; color: var(--text-muted);">Atención con cita previa</span></td>
+                  <td class="price-highlight">$9 / hora</td>
+                  <td class="price-highlight">$11 / hora</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Tabla Paquetes escolares mensuales -->
+          <div class="table-card">
+            <div class="table-card-header">
+              <h3>Paquetes escolares mensuales</h3>
+              <p>Alternativa de acompañamiento continuo</p>
+            </div>
+            <table>
+              <thead>
+                <tr>
+                  <th>Modalidad</th>
+                  <th>Clases</th>
+                  <th>Precio</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Virtual</strong></td>
+                  <td>8 clases</td>
+                  <td class="price-highlight">$44</td>
+                </tr>
+                <tr>
+                  <td><strong>Presencial</strong></td>
+                  <td>8 clases</td>
+                  <td class="price-highlight">$60</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="pricing-notes reveal">
+          <div>
+            <h4>Consideraciones sobre los precios y pagos</h4>
+            <ul>
+              <li>Son tarifas de apertura y pueden actualizarse posteriormente.</li>
+              <li>Se respeta el precio de las clases o paquetes que ya hayan sido pagados.</li>
+              <li>La tarifa vigente se comunica siempre antes de confirmar una contratación.</li>
+              <li>Los pagos se realizan anticipadamente mediante transferencia o depósito.</li>
+            </ul>
+          </div>
+          <div class="trial-highlight-box">
+            <strong>🎁 Clase de prueba gratuita</strong>
+            <p>30 minutos mediante videollamada para conocer nuestro método de enseñanza.</p>
+            <a href="https://wa.me/593984019121?text=Hola%20Aula%20Eureka,%20quisiera%20consultar%20sobre%20los%20precios%20y%20agendar%20la%20clase%20de%20prueba%20gratuita." target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width: 100%;">
+              Consultar tarifas y probar gratis
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. PROGRAMA DE APOYO EDUCATIVO -->
+    <section id="apoyo-educativo" class="section-padding support-section">
+      <div class="container">
+        <div class="support-wrapper reveal">
+          <div>
+            <span class="badge badge-light">Compromiso Social</span>
+            <h2>Programa de apoyo educativo</h2>
+            <p class="support-quote">«Aprender no debería depender de la situación económica».</p>
+            <p>
+              Sabemos que algunas familias atraviesan momentos económicos complejos. Por ello, Aula Eureka contempla la posibilidad de ofrecer <strong>tarifas solidarias</strong> a quienes realmente lo necesiten, evaluando cada caso con empatía, respeto y confidencialidad.
+            </p>
+            <ul class="support-rules">
+              <li>• Los cupos solidarios son limitados y están sujetos a disponibilidad de horario.</li>
+              <li>• No solicitamos documentos financieros ni información íntima por WhatsApp.</li>
+              <li>• Cada solicitud se valora de forma individual y confidencial.</li>
+            </ul>
+            <a href="https://wa.me/593984019121?text=Hola%20Aula%20Eureka,%20quisiera%20consultar%20de%20manera%20confidencial%20sobre%20el%20Programa%20de%20apoyo%20educativo." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+              Consultar sobre el programa por WhatsApp
+            </a>
+          </div>
+
+          <div class="support-steps-card">
+            <h3>¿Cómo funciona el programa?</h3>
+            <div class="step-item">
+              <div class="step-num">1</div>
+              <div class="step-text">
+                <strong>Contacto inicial</strong>
+                <span>La familia se comunica directamente mediante WhatsApp.</span>
+              </div>
+            </div>
+            <div class="step-item">
+              <div class="step-num">2</div>
+              <div class="step-text">
+                <strong>Breve contexto</strong>
+                <span>Explica brevemente su situación y la necesidad académica del estudiante.</span>
+              </div>
+            </div>
+            <div class="step-item">
+              <div class="step-num">3</div>
+              <div class="step-text">
+                <strong>Evaluación confidencial</strong>
+                <span>Se analiza cada solicitud de manera individual y respetuosa.</span>
+              </div>
+            </div>
+            <div class="step-item">
+              <div class="step-num">4</div>
+              <div class="step-text">
+                <strong>Asignación según cupos</strong>
+                <span>Si existe disponibilidad, se ofrece una tarifa reducida acorde al caso.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. PRESENTACIÓN DEL DOCENTE -->
+    <section id="docente" class="section-padding teacher-section">
+      <div class="container">
+        <div class="teacher-card reveal">
+          <!-- Espacio reservado para fotografía profesional del docente -->
+          <div class="teacher-photo-placeholder" role="img" aria-label="Espacio reservado para fotografía profesional de Kevin Villa">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            <strong>Espacio para fotografía del docente</strong>
+            <span>Kevin Villa — Aula Eureka</span>
+          </div>
+
+          <div class="teacher-info">
+            <span class="badge badge-light">Docente Fundador</span>
+            <h2>Hola, soy Kevin Villa</h2>
+            <ul class="teacher-credentials">
+              <li><span class="check-circle">✓</span><span>Licenciado en Pedagogía de las Matemáticas y la Física.</span></li>
+              <li><span class="check-circle">✓</span><span>Actualmente cursa una maestría en Pedagogía de las Ciencias Experimentales en la Universidad de Cuenca.</span></li>
+              <li><span class="check-circle">✓</span><span>Experiencia docente en colegio acompañando procesos de aprendizaje en aula.</span></li>
+              <li><span class="check-circle">✓</span><span>Trabaja con metodologías activas, recursos digitales, simuladores y explicaciones prácticas.</span></li>
+            </ul>
+            <blockquote class="teacher-quote">
+              «Mi objetivo es que los estudiantes comprendan las Matemáticas y la Física, desarrollen confianza en sus capacidades y aprendan a resolver problemas por sí mismos. Creo que aprender no consiste en memorizar fórmulas, sino en comprender cómo y por qué funcionan».
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. PREGUNTAS FRECUENTES -->
+    <section id="preguntas" class="section-padding">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="badge badge-light">Dudas Comunes</span>
+          <h2>Preguntas frecuentes</h2>
+          <p>
+            Resolvemos tus inquietudes principales sobre nuestras clases, modalidades y formas de trabajo.
+          </p>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>¿Qué niveles educativos atienden?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Atendemos a estudiantes de colegio desde 7.º de Educación General Básica (EGB) hasta 3.º de Bachillerato General Unificado (BGU), así como a estudiantes universitarios en las áreas de Matemáticas y Física.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>¿Las clases son virtuales o presenciales?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Ofrecemos ambas modalidades: clases presenciales en la ciudad de Cuenca, Ecuador (de 08:00 a 17:00), y clases virtuales para estudiantes de cualquier ciudad (de 08:00 a 21:00, con opción hasta las 23:00 en casos urgentes previa coordinación).</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>¿Cómo funciona la clase de prueba gratuita?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Es una sesión gratuita de 30 minutos realizada mediante videollamada. Sirve para conocer las necesidades del estudiante, revisar temas puntuales y mostrar nuestra metodología de enseñanza antes de contratar clases o paquetes.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>¿Cómo se realizan los pagos?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Los pagos se realizan de forma anticipada mediante transferencia o depósito bancario, una vez confirmada la tarifa vigente y el horario acordado por WhatsApp.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>¿Puedo solicitar la resolución de un ejercicio en video?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Sí. A través del servicio «Ejercicios resueltos paso a paso», puedes enviarnos una fotografía o el enunciado por WhatsApp. Evaluamos la complejidad, te indicamos el valor y tiempo de entrega, y te enviamos un video explicativo detallando todo el razonamiento para que aprendas a resolverlo.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>¿Cómo puedo acceder al programa de apoyo educativo?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Debes comunicarte por WhatsApp explicando brevemente tu situación. Cada solicitud se evalúa de manera individual y confidencial, sin pedir documentos financieros ni información íntima, y se asigna una tarifa solidaria según la disponibilidad de cupos.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>¿Atienden estudiantes universitarios?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Sí, brindamos asesorías personalizadas de apoyo universitario en Matemáticas y Física. Las sesiones se coordinan previamente con cita previa en modalidad virtual ($9/hora) o presencial en Cuenca ($11/hora).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. CONTACTO Y REDES SOCIALES -->
+    <section id="contacto" class="section-padding tech-grid-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="badge badge-light">Contacto Directo</span>
+          <h2>Conversemos sobre tus objetivos académicos</h2>
+          <p>
+            Elige el motivo de tu consulta para iniciar una conversación directa por WhatsApp o utiliza nuestros canales oficiales.
+          </p>
+        </div>
+
+        <div class="contact-grid reveal">
+          <!-- Accesos directos WhatsApp con mensajes personalizados -->
+          <div class="contact-card">
+            <h3>Consultas rápidas por WhatsApp</h3>
+            <p>Selecciona una opción y se abrirá un mensaje listo para enviar:</p>
+            <div class="quick-wa-grid">
+              <a href="https://wa.me/593984019121?text=Hola%20Aula%20Eureka,%20quisiera%20solicitar%20una%20clase%20de%20prueba%20gratuita%20de%2030%20minutos." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                Solicitar una clase de prueba gratuita
+              </a>
+              <a href="https://wa.me/593984019121?text=Hola%20Aula%20Eureka,%20quisiera%20consultar%20precios%20y%20disponibilidad%20de%20horarios." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                Consultar precios y paquetes
+              </a>
+              <a href="https://wa.me/593984019121?text=Hola%20Aula%20Eureka,%20quisiera%20solicitar%20la%20resoluci%C3%B3n%20de%20un%20ejercicio%20con%20explicaci%C3%B3n%20en%20video." target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">
+                Solicitar resolución de ejercicios en video
+              </a>
+              <a href="https://wa.me/593984019121?text=Hola%20Aula%20Eureka,%20quisiera%20consultar%20sobre%20el%20Programa%20de%20apoyo%20educativo." target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">
+                Consultar por el programa de apoyo educativo
+              </a>
+            </div>
+          </div>
+
+          <!-- Datos oficiales de contacto -->
+          <div class="contact-card">
+            <h3>Canales oficiales y ubicación</h3>
+            <p>Información verificada de atención y seguimiento:</p>
+            <div class="contact-methods">
+              <div class="contact-method-item">
+                <div aria-hidden="true" style="font-size: 1.3rem;">📱</div>
+                <div>
+                  <strong>WhatsApp directo</strong>
+                  <a href="https://wa.me/593984019121" target="_blank" rel="noopener noreferrer">+593 98 401 9121</a>
+                </div>
+              </div>
+
+              <div class="contact-method-item">
+                <div aria-hidden="true" style="font-size: 1.3rem;">✉️</div>
+                <div>
+                  <strong>Correo electrónico</strong>
+                  <a href="mailto:eurekaa21226@gmail.com">eurekaa21226@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-method-item">
+                <div aria-hidden="true" style="font-size: 1.3rem;">📘</div>
+                <div>
+                  <strong>Facebook oficial</strong>
+                  <a href="https://www.facebook.com/profile.php?id=61597099921647" target="_blank" rel="noopener noreferrer">Visitar página en Facebook</a>
+                </div>
+              </div>
+
+              <div class="contact-method-item">
+                <div aria-hidden="true" style="font-size: 1.3rem;">📍</div>
+                <div>
+                  <strong>Modalidad y ubicación</strong>
+                  <span class="plain-text">Presencial en Cuenca, Ecuador • Virtual para cualquier ciudad.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 12. PIE DE PÁGINA -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo">
+            <div class="brand-icon" aria-hidden="true">∑∫</div>
+            <div class="brand-text">
+              <span class="brand-name">Aula Eureka</span>
+              <span class="brand-tagline">Entiende, no memorices</span>
+            </div>
+          </div>
+          <p>
+            Servicios educativos especializados en Matemáticas y Física. Clases presenciales en Cuenca, Ecuador y virtuales para cualquier ciudad.
+          </p>
+        </div>
+
+        <div>
+          <h4>Navegación</h4>
+          <ul class="footer-links">
+            <li><a href="#propuesta">Propuesta educativa</a></li>
+            <li><a href="#servicios">Servicios educativos</a></li>
+            <li><a href="#ejercicios-video">Ejercicios resueltos en video</a></li>
+            <li><a href="#precios">Precios y paquetes</a></li>
+            <li><a href="#apoyo-educativo">Programa de apoyo educativo</a></li>
+            <li><a href="#docente">Docente Kevin Villa</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contacto</h4>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/593984019121" target="_blank" rel="noopener noreferrer">WhatsApp: +593 98 401 9121</a></li>
+            <li><a href="mailto:eurekaa21226@gmail.com">eurekaa21226@gmail.com</a></li>
+            <li><a href="https://www.facebook.com/profile.php?id=61597099921647" target="_blank" rel="noopener noreferrer">Facebook Oficial</a></li>
+            <li><span>Cuenca, Ecuador</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="currentYear">2026</span> Aula Eureka — Todos los derechos reservados.</span>
+        <span>Entiende, no memorices.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a href="https://wa.me/593984019121?text=Hola%20Aula%20Eureka,%20quisiera%20recibir%20informaci%C3%B3n%20sobre%20sus%20clases." target="_blank" rel="noopener noreferrer" class="floating-wa" aria-label="Contactar por WhatsApp">
+    <span>💬</span>
+    <span>WhatsApp</span>
+  </a>
+
+  <script>
+    // Menú móvil
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const navLinks = document.getElementById('navLinks');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      mobileMenuBtn.setAttribute('aria-expanded', isOpen);
+    });
+
+    // Cerrar menú móvil al hacer clic en un enlace
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Acordeón de Preguntas Frecuentes (FAQ)
+    const faqItems = document.querySelectorAll('.faq-item');
+    faqItems.forEach(item => {
+      const btn = item.querySelector('.faq-question');
+      btn.addEventListener('click', () => {
+        const isActive = item.classList.contains('active');
+        faqItems.forEach(i => {
+          i.classList.remove('active');
+          i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+        });
+        if (!isActive) {
+          item.classList.add('active');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // Animaciones sutiles al desplazarse
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    // Año actual en el pie de página
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
